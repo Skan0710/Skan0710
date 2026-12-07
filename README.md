@@ -20,7 +20,7 @@
 
 ## About
 
-I build practical software at the intersection of **full-stack engineering, AI, and real-world workflows**. My favorite projects turn complicated inputs—commutes, documents, music taste, or match data—into products that feel simple, fast, and useful.
+I build practical software at the intersection of **full-stack engineering, AI, and real-world workflows**. My favorite projects turn complicated inputs—commutes, documents, music taste, or match data—into products that feel simple, fast, and useful...
 
 ```text
 Currently exploring  →  AI products, retrieval systems, developer tools, data-informed UX
@@ -28,7 +28,7 @@ I care about          →  Clear architecture, thoughtful interfaces, reliable s
 Best collaboration    →  A hard problem with a real user on the other side
 ```
 
-## What I Build
+## What I Build 
 
 <table>
 <tr>
